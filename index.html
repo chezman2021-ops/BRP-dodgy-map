@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>FiveM Coordinate Map</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+
+<div id="panel">
+
+<h3>Add Marker</h3>
+
+<input id="markerName" placeholder="Marker name">
+
+
+<input id="coords" placeholder="vec3(215.42, -810.12, 30.73)">
+
+
+<button onclick="addMarker()">
+Add Marker
+</button>
+
+
+<button onclick="exportMarkers()">
+Export JSON
+</button>
+
+
+</div>
+
+
+
+<div id="map">
+
+<img src="images/map.jpg">
+
+</div>
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
